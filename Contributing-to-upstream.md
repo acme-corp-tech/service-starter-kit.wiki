@@ -14,6 +14,7 @@ git add ./resources/diagrams/brick-starter-kit*
 
 grep -v 'github.com/bool64/brick ' go.mod >go.mod2 && mv go.mod2 go.mod
 go mod tidy
+make fix-lint
 git add .
 git commit -m "Rename lib"
 ```
@@ -39,6 +40,7 @@ mv ./resources/diagrams/brick-starter-kit_system.puml ./resources/diagrams/servi
 
 grep -v 'github.com/acme-corp-tech/brick ' go.mod >go.mod2 && mv go.mod2 go.mod
 go mod tidy
+make fix-lint
 git add .
 git commit -m "Rename lib"
 ```
